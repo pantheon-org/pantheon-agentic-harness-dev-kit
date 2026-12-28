@@ -68,9 +68,10 @@ requests are squash-merged, so the title is the commit message release-please re
 release-please's defaults, listed in `.github/commit-types.txt`. The title workflow holds a copy of the list in its
 regex, and `.github/scripts/check-commit-types.sh` fails if the two drift apart.
 
-The Rust toolchain version is set in `rust-toolchain.toml` (the source of truth), `mise.toml`, `rust-ci.yml` and
-`cargo-deny.yml`, with `rust-version` in `Cargo.toml` as its major.minor. Change them together:
-`.github/scripts/check-toolchain-version.sh` runs in `rust-ci.yml` and fails if they differ.
+The Rust toolchain version is set in `rust-toolchain.toml` (the source of truth), `.mise.toml`, `ci-testing.yml` and
+`scan-cargo-deny.yml`, with `rust-version` in `Cargo.toml` as its major.minor. Those workflows and `.mise.toml` are
+rendered, so change `toolchain` in `.scaffold/config.pkl` and render.
+`.github/scripts/check-toolchain-version.sh` runs in `ci-testing.yml` and fails if they differ.
 
 ## History
 
