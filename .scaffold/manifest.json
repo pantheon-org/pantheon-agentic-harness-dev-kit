@@ -534,7 +534,7 @@
     },
     "hk.pkl": {
       "class": "seed",
-      "hash": "0ed39ab5c268251effb5d33a762363dc679da7061175a9354d4d48d6472f9e6c",
+      "hash": "c671c12541f304be7936a3ec6a321d519e52b9ee681edb05dc537a20b1b07901",
       "builtins": [
         "hk"
       ]
