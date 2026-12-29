@@ -435,6 +435,11 @@
         "sync-labels"
       ]
     },
+    ".github/workflows/repo-upgrade-scaffold.yml": {
+      "class": "owned",
+      "hash": "fcb24bc3a37076e9fbd4db794f9db88b72ae615784ecbca8c530bab0723772a4",
+      "removeOnDetach": true
+    },
     ".github/workflows/scan-analysis.yml": {
       "class": "owned",
       "hash": "7606f99eb011cb65c4a7da9c90fafebfc9194bfeb60672a6fc00acae7fb4fbba",
